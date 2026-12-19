@@ -1,0 +1,8 @@
+{
+  "name": "Remix VidKey AI",
+  "description": "যেকোনো YouTube ভিডিও লিংক থেকে স্ক্রিনে দেখানো ও মুখে বলা পাসওয়ার্ড, সম্পূর্ণ ট্রান্সক্রিপ্ট এবং সারাংশ সেকেন্ডের মধ্যে বের করে।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

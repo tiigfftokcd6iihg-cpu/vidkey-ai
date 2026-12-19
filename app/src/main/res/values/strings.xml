@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">VidKey AI</string>
+    <string name="tagline">যেকোনো ভিডিও লিংক থেকে পাসওয়ার্ড, ট্রান্সক্রিপ্ট ও সারাংশ</string>
+
+    <string name="nav_scan">স্ক্যান</string>
+    <string name="nav_history">ইতিহাস</string>
+
+    <string name="hero_badge">AI ভিডিও এক্সট্র্যাক্টর</string>
+    <string name="hero_title">ভিডিও লিংক দিন,\nসব পাসওয়ার্ড পান সেকেন্ডেই</string>
+    <string name="hero_subtitle">স্ক্রিনে দেখানো ও মুখে বলা পাসওয়ার্ড, ট্রান্সক্রিপ্ট এবং সারাংশ স্বয়ংক্রিয়ভাবে বের করে</string>
+
+    <string name="input_label">YouTube বা ভিডিও লিংক</string>
+    <string name="input_placeholder">https://youtu.be/... এখানে পেস্ট করুন</string>
+    <string name="action_paste">পেস্ট</string>
+    <string name="action_clear">মুছুন</string>
+    <string name="action_analyze">এখনই বের করুন</string>
+    <string name="action_analyzing">বিশ্লেষণ চলছে…</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_copied">কপি হয়েছে!</string>
+    <string name="action_copy_all">সব কপি</string>
+    <string name="action_share">শেয়ার</string>
+    <string name="action_delete">মুছুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_back">ফিরে যান</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+
+    <string name="firebase_notice_title">ডেমো / স্যাম্পল আউটপুট মোড</string>
+    <string name="firebase_notice_body">লাইভ AI বিশ্লেষণের জন্য Firebase AI Logic প্রয়োজন। এখন স্পষ্টভাবে চিহ্নিত নমুনা (sample) ফলাফল দেখানো হচ্ছে।</string>
+    <string name="sample_badge">নমুনা ফলাফল</string>
+
+    <string name="quick_samples_title">এক ট্যাপে টেস্ট করুন</string>
+    <string name="recent_scans_title">সাম্প্রতিক স্ক্যান</string>
+    <string name="see_all">সব দেখুন</string>
+
+    <string name="feature_screen_title">স্ক্রিনের পাসওয়ার্ড</string>
+    <string name="feature_screen_desc">ভিডিও ফ্রেমে দেখানো কোড ও পাসওয়ার্ড</string>
+    <string name="feature_spoken_title">মুখে বলা পাসওয়ার্ড</string>
+    <string name="feature_spoken_desc">কথার মধ্যে বলা গোপন কোড ও পিন</string>
+    <string name="feature_transcript_title">ট্রান্সক্রিপ্ট</string>
+    <string name="feature_summary_title">সারাংশ</string>
+
+    <string name="tab_passwords">পাসওয়ার্ড</string>
+    <string name="tab_summary">সারাংশ</string>
+    <string name="tab_transcript">ট্রান্সক্রিপ্ট</string>
+
+    <string name="section_screen_passwords">স্ক্রিনে দেখানো পাসওয়ার্ড</string>
+    <string name="section_spoken_passwords">মুখে বলা পাসওয়ার্ড</string>
+    <string name="section_summary_tldr">সংক্ষিপ্ত সারাংশ</string>
+    <string name="section_key_points">গুরুত্বপূর্ণ পয়েন্ট</string>
+    <string name="section_chapters">ভিডিও অধ্যায়সমূহ</string>
+
+    <string name="no_passwords_found">এই ভিডিওতে কোনো পাসওয়ার্ড পাওয়া যায়নি</string>
+    <string name="search_transcript_hint">ট্রান্সক্রিপ্ট বা পাসওয়ার্ড খুঁজুন…</string>
+    <string name="search_history_hint">ইতিহাস খুঁজুন…</string>
+
+    <string name="history_title">সংরক্ষিত ইতিহাস</string>
+    <string name="history_empty_title">এখনও কোনো ভিডিও স্ক্যান করা হয়নি</string>
+    <string name="history_empty_subtitle">হোম স্ক্রিনে যেকোনো YouTube লিংক পেস্ট করুন অথবা YouTube থেকে সরাসরি শেয়ার করুন।</string>
+    <string name="delete_confirm_title">রেকর্ড মুছে ফেলবেন?</string>
+    <string name="delete_confirm_body">এই সংরক্ষিত বিশ্লেষণটি আপনার ডিভাইস থেকে স্থায়ীভাবে মুছে যাবে।</string>
+
+    <string name="error_empty_url">অনুগ্রহ করে একটি ভিডিও বা YouTube লিংক দিন।</string>
+    <string name="error_invalid_url">সঠিক ভিডিও লিংক দিন (যেমন https://youtu.be/... বা https://youtube.com/watch?v=...)।</string>
+    <string name="msg_clipboard_empty">ক্লিপবোর্ডে কোনো লিংক পাওয়া যায়নি।</string>
+    <string name="msg_copied_password">পাসওয়ার্ড কপি হয়েছে</string>
+    <string name="msg_copied_all_passwords">সব পাসওয়ার্ড কপি হয়েছে</string>
+    <string name="msg_copied_summary">সারাংশ কপি হয়েছে</string>
+    <string name="msg_copied_transcript">সম্পূর্ণ ট্রান্সক্রিপ্ট কপি হয়েছে</string>
+    <string name="msg_deleted">ইতিহাস থেকে মুছে ফেলা হয়েছে</string>
+
+    <string name="cd_app_logo">VidKey AI লোগো</string>
+    <string name="cd_hero_banner">ভিডিও স্ক্যানিং ব্যানার</string>
+    <string name="cd_empty_history">খালি ইতিহাসের চিত্র</string>
+    <string name="cd_video_thumbnail">ভিডিও থাম্বনেইল</string>
+    <string name="cd_copy_password">পাসওয়ার্ড কপি করুন</string>
+    <string name="cd_clear_url">লিংক মুছে ফেলুন</string>
+    <string name="cd_paste_url">ক্লিপবোর্ড থেকে পেস্ট করুন</string>
+    <string name="cd_delete_item">ইতিহাস মুছুন</string>
+    <string name="cd_share_result">ফলাফল শেয়ার করুন</string>
+    <string name="cd_open_video">মূল ভিডিও খুলুন</string>
+</resources>
